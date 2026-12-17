@@ -1300,9 +1300,9 @@ checksum = "47d9d19d1d6efa0109d2f65ff4c85cddd50bd572e5a00127ab10987290bcefae"
 
 [[package]]
 name = "loadprobe"
-version = "2.4.2"
+version = "2.4.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "585c882079cc12c50f2d83a09d59d36be3d65011e9ddaf3df97bb4b1aa841d04"
+checksum = "79d5a8836fd01916229bfb0f24b391e4c0be09041f1f66b0d184c353bed2bc0b"
 dependencies = [
  "clap",
  "colored",
@@ -1358,9 +1358,9 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
 name = "mercs2_formats"
-version = "7.2.0"
+version = "7.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a4e0f499b27a967dd884d329e2ef40945e0f8f101304578be32f080f988b892a"
+checksum = "c34d11f07ff4d093ab1b1dd6abc8d713916262470f1cd2385ccf1f3b13025737"
 dependencies = [
  "aes",
  "cmac",
